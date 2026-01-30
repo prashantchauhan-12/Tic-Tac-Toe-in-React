@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Tic-Tac-Toe-in-React/static/css/main.19a987cf.css",
+    "main.js": "/Tic-Tac-Toe-in-React/static/js/main.d786ab43.js",
+    "static/js/453.cbee0113.chunk.js": "/Tic-Tac-Toe-in-React/static/js/453.cbee0113.chunk.js",
+    "index.html": "/Tic-Tac-Toe-in-React/index.html",
+    "main.19a987cf.css.map": "/Tic-Tac-Toe-in-React/static/css/main.19a987cf.css.map",
+    "main.d786ab43.js.map": "/Tic-Tac-Toe-in-React/static/js/main.d786ab43.js.map",
+    "453.cbee0113.chunk.js.map": "/Tic-Tac-Toe-in-React/static/js/453.cbee0113.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.19a987cf.css",
+    "static/js/main.d786ab43.js"
+  ]
+}
